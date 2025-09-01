@@ -1,0 +1,27 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden; /* keeps horizontal overflow hidden */
+    overflow-y: auto;   /* allows vertical scrolling */
+    height: 100%;
+}
+
+/* Make all sections scale nicely */
+section, .services, .installation-wrapper, .about-content, .clients-container {
+    padding-left: 15px;
+    padding-right: 15px;
+    box-sizing: border-box;
+}
+
+/* Prevent text/content from overflowing */
+h1, h2, h3, p {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+/* Make images and videos always scale */
+img, iframe, video {
+    max-width: 100%;
+    height: auto;
+}
